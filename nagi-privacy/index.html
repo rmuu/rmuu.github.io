@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="iPhone用の静音カメラ Nagi の使い方、写真の保存と権限に関するよくある質問、プライバシーポリシー、お問い合わせ先。">
+  <meta name="referrer" content="no-referrer">
+  <title>静音カメラ Nagi｜サポートとプライバシーポリシー</title>
+  <link rel="icon" href="./icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="./icon.png">
+  <style>
+    :root {
+      --paper:#fafafc; --ink:#17181b; --body:#383940; --dim:#60626c;
+      --rule:#dcdde2; --link:#0054af; --accent:#e79b00; --mark:#fff0bd;
+      --raised:#efeff3; --rail:clamp(1.25rem,5.5vw,4rem);
+      -webkit-text-size-adjust:100%; font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;
+    }
+    @media(prefers-color-scheme:dark){
+      :root{--paper:#0c0d10;--ink:#f7f7fa;--body:#d4d5dc;--dim:#a8aab5;--rule:#33353d;--link:#8bc4ff;--accent:#ffd339;--mark:#403311;--raised:#1d1f25}
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--body);line-height:1.8;overflow-wrap:anywhere;line-break:strict}
+    .wrap{max-width:69rem;margin:auto;padding-left:max(var(--rail),env(safe-area-inset-left));padding-right:max(var(--rail),env(safe-area-inset-right))}
+    h1,h2,h3,summary,dt{margin:0;color:var(--ink);font-weight:650;line-height:1.45}
+    h1{font-size:clamp(1.38rem,4vw,2.1rem);letter-spacing:-.025em}
+    h2{font-size:clamp(1.26rem,4.7vw,1.65rem);letter-spacing:-.025em;text-wrap:balance}
+    h3{font-size:1.02rem;margin-top:1.55rem}
+    a{color:var(--link);text-underline-offset:.24em;text-decoration-thickness:1px}
+    a:focus-visible,summary:focus-visible{outline:3px solid var(--link);outline-offset:5px;border-radius:4px}
+    p,dl,dd{margin:0}p,dd{margin-top:.36rem}section>p{margin-top:.84rem}
+    header{display:flex;align-items:center;gap:clamp(.85rem,2.6vw,1.45rem);padding:clamp(2rem,6vw,4rem) 0 1.65rem;border-bottom:1px solid var(--rule)}
+    header img{width:clamp(3.75rem,12vw,5.45rem);height:auto;display:block;border-radius:22%;box-shadow:0 4px 14px #0002}
+    header p,footer{font-size:.84rem;line-height:1.6;color:var(--dim)}header p{margin-top:.18rem}
+    .layout{display:grid;grid-template-columns:11.5rem 1fr;gap:clamp(2rem,5.4vw,5rem);align-items:start}
+    nav{display:flex;flex-direction:column;padding-top:2.25rem;position:sticky;top:1rem}
+    nav a{display:flex;align-items:center;min-height:44px;color:var(--ink);font-size:.91rem;font-weight:550;text-decoration:none}
+    nav a:hover{text-decoration:underline}
+    section{padding:2.75rem 0;scroll-margin-top:.5rem;border-top:1px solid var(--rule)}
+    section:first-child{border:0}
+    h2::before{display:inline-block;content:"";margin-right:.55em;vertical-align:.12em;width:.46em;height:.46em;background:var(--accent);border-radius:50%}
+    .modes{margin-top:1.3rem}
+    .modes div{display:grid;grid-template-columns:5rem 1fr;gap:1.1rem;padding:.65rem 0}
+    .modes dt{align-self:start;text-align:center;margin-top:.12rem;font-size:.91rem;padding:.32rem .38rem;background:var(--raised);border-radius:2rem}
+    .modes div:first-child dt{background:var(--mark)}
+    .modes dd{margin:0}
+    .hint{font-size:.91rem;color:var(--dim)}
+    details{border-bottom:1px solid var(--rule)}
+    details:last-child{border:0}
+    #faq h2{margin-bottom:.65rem}
+    summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:.8rem;list-style:none;padding:1rem 0;font-size:1rem}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:"";width:.48rem;height:.48rem;flex:none;border:solid var(--dim);border-width:0 1.6px 1.6px 0;transform:rotate(45deg);margin:0 .36rem .25rem 0}
+    details[open] summary::after{transform:rotate(225deg);margin-bottom:-.18rem}
+    details p{padding:0 .75rem 1.3rem 0;margin:0}
+    #privacy ul{padding-left:1.35rem;margin:.5rem 0 0}
+    li{padding-left:.12rem;margin-top:.38rem}
+    #contact a{display:inline-block;padding:.55rem 0;min-height:44px;font-weight:600}
+    footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 1.4rem;padding:1.35rem 0 max(2rem,env(safe-area-inset-bottom));border-top:1px solid var(--rule)}
+    footer a{color:inherit;min-height:44px}
+    @media(max-width:49rem){
+      .layout{display:block}
+      header{border:0;padding-bottom:1rem}
+      nav{flex-direction:row;position:static;padding:0 0 .4rem;gap:0 clamp(.85rem,4vw,1.6rem);flex-wrap:wrap;border-bottom:1px solid var(--rule)}
+      nav a{font-size:.84rem}
+      section{padding:2rem 0}
+    }
+    @media(max-width:30rem){
+      header p{font-size:.78rem}
+      nav{display:grid;grid-template-columns:1fr 1.14fr;column-gap:.5rem}
+      .modes div{grid-template-columns:4.35rem 1fr;gap:.7rem}
+      .modes dt{font-size:.85rem}
+      .modes dd{font-size:.95rem}
+    }
+  </style>
+</head>
+<body id="top">
+<div class="wrap">
+  <header>
+    <img src="./icon.png" width="440" height="440" alt="">
+    <div>
+      <h1>静音カメラ Nagi</h1>
+      <p>iPhone用アプリのサポート</p>
+    </div>
+  </header>
+  <div class="layout">
+    <nav aria-label="目次">
+      <a href="#support">使い方</a>
+      <a href="#faq">よくある質問</a>
+      <a href="#contact">お問い合わせ</a>
+      <a href="#privacy">プライバシー</a>
+    </nav>
+    <main>
+      <section id="support">
+        <h2>撮影を始める</h2>
+        <p>初めて開いたら、カメラの使用と「写真」への追加を許可してください。Nagiは「静音」で起動します。画面下のモード名をタップするか、撮影画面を左右にスワイプして切り替えられます。</p>
+        <dl class="modes">
+          <div>
+            <dt>静音</dt>
+            <dd>シャッター音を抑えて写真を撮ります。通常の写真撮影で消音できないときは、カメラの映像から1コマを保存します。動画や音声は記録しません。</dd>
+          </div>
+          <div>
+            <dt>写真</dt>
+            <dd>画質を優先したいときに使います。シャッター音が鳴ることがあるため、切り替え時に確認が表示されます。</dd>
+          </div>
+          <div>
+            <dt>ビデオ</dt>
+            <dd>赤いボタンで録画を始め、もう一度押すと停止します。音声も録るときは、録画を始める前にマイクをオンにしてください。</dd>
+          </div>
+        </dl>
+        <h3>ピントと明るさを調整する</h3>
+        <p>ピントを合わせたい場所をタップします。枠が表示されている間に指を上下に動かすと明るさが変わります。長押しでピントと露出を固定し、もう一度タップすると解除できます。</p>
+        <h3>タイマーや縦横比を変更する</h3>
+        <p>撮影画面の右上にあるスライダーのボタンから撮影コントロールを開きます。「設定」をタップすると、グリッドや水平表示、前面カメラの左右反転なども選べます。</p>
+        <p class="hint">人を撮影するときは相手の同意を得て、撮影場所のルールを守ってください。</p>
+      </section>
+      <section id="faq">
+        <h2>よくある質問</h2>
+        <details>
+          <summary>静音で撮ると画質が変わりますか？</summary>
+          <p>「撮影設定」の「現在の撮影方式」を確認してください。「静音・フレーム保存」の場合、解像度や暗い場所での写りが通常の写真と異なります。機種やiOSのバージョンによって動作が変わるため、静かな場所で使う前に一度お試しください。</p>
+        </details>
+        <details>
+          <summary>24 MPや48 MPで保存できません</summary>
+          <p>「希望する解像度」は写真撮影で使う目安です。実際のサイズはレンズや明るさ、縦横比によって変わります。対応機種で24 MPを使うときは「写真」で縦横比を4:3に設定してください。仕上がりはiPhoneの「写真」アプリで確認できます。</p>
+        </details>
+        <details>
+          <summary>写真が保存されないときは？</summary>
+          <p>「未保存」と表示されたらNagiを終了せず、iPhoneの空き容量と「設定」→「アプリ」→「Nagi」で写真への追加が許可されているかを確認します。Nagiに戻って「保存を再試行」をタップしてください。</p>
+        </details>
+        <details>
+          <summary>ビデオに音が入りません</summary>
+          <p>マイクは初期状態でオフです。「ビデオ」でマイクをオンにし、アクセスを許可してください。以前に許可しなかった場合は、iPhoneの「設定」→「アプリ」→「Nagi」で変更できます。</p>
+        </details>
+        <details>
+          <summary>ロック画面から撮影するには？</summary>
+          <p>最初にロックを解除してNagiを開き、カメラの使用と写真への追加を許可します。ロック画面を長押しして「カスタマイズ」を開き、下部のコントロールに「Nagi」を追加してください。ロック中の撮影画面では、以前の写真は表示されません。</p>
+        </details>
+      </section>
+      <section id="contact">
+        <h2>お問い合わせ</h2>
+        <p>ご質問、不具合のご報告、プライバシーに関するご相談は、下記のメールアドレスで受け付けています。</p>
+        <a href="mailto:no.61916@gmail.com?subject=Nagi">no.61916@gmail.com</a>
+        <p class="hint">不具合の際は、iPhoneの機種名、iOSのバージョン、撮影モードと症状をお知らせください。写真やビデオを添付する必要はありません。</p>
+      </section>
+      <section id="privacy">
+        <h2>プライバシーポリシー</h2>
+        <p class="hint">制定日　<time datetime="2026-12-15">2026年12月15日</time></p>
+        <p>静音カメラ Nagi（以下「Nagi」）は撮影と画像処理を端末内で行います。開発者はアプリを通じて写真、ビデオ、音声、利用履歴などの個人データを収集しません。アカウント登録は不要です。</p>
+        <h3>アプリが使用する機能</h3>
+        <ul>
+          <li><strong>カメラ</strong>　撮影画面の表示、写真とビデオの撮影に使用します。</li>
+          <li><strong>写真</strong>　撮影した写真とビデオを保存するため、追加の権限を求めます。写真選択画面を使う場合、Nagiが読み込むのは利用者が選んだ画像だけです。</li>
+          <li><strong>マイク</strong>　音声付きビデオの撮影に使用します。静音と写真のモードでは音声を録音しません。</li>
+          <li><strong>端末の傾き</strong>　水平表示をオンにしたときに使用します。傾きの履歴は保存しません。</li>
+        </ul>
+        <h3>保存と削除</h3>
+        <p>撮影した写真とビデオは「写真」アプリで管理・削除できます。Nagiは直近の撮影内容の確認や保存の再試行に一時ファイルを使い、一部の撮影設定を端末内に保存します。Nagiを削除しても「写真」に保存済みのデータは残ります。</p>
+        <h3>外部への送信と共有</h3>
+        <p>Nagiには独自のアップロード機能がありません。広告、利用状況の解析、トラッキングのための外部サービスも使用しません。利用者が共有先を選んだ場合や、iCloud写真を有効にしている場合は、各サービスの設定とプライバシーポリシーが適用されます。</p>
+        <h3>お問い合わせと変更について</h3>
+        <p><a href="#contact">お問い合わせ</a>の際にメールでお送りいただいた内容と連絡先は、ご相談への対応に使用します。このポリシーを変更する場合は、本ページに変更内容と日付を掲載します。</p>
+      </section>
+    </main>
+  </div>
+  <footer><span>© 2026 Ryota Murakami</span><a href="#top">ページの先頭へ ↑</a></footer>
+</div>
+</body>
+</html>
